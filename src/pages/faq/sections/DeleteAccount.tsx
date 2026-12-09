@@ -37,12 +37,13 @@ export default function DeleteAccount() {
                     Select
                     <span className={styles.calloutWithIcon}>
                       <Icon name="settings" style={{height: 16, width: 16}}/>
-                      Open Settings
+                      Settings
                     </span>
                     from the menu.
                   </li>
-                  <li>Scroll down to the bottom and tap <b>Delete account.</b></li>
-                  <li>Confirm your choice in the dialog window.</li>
+                  <li>Scroll down to <b>Danger Zone</b> and tap <b>Delete Account</b>.</li>
+                  <li>On the <b>Account Deletion</b> page, select <b>Anonymize</b> or <b>Delete</b> for each row.</li>
+                  <li>Tap <b>Delete</b>, then confirm.</li>
                 </ol>
                 <div className={styles.gifContainer}>
                 <video

@@ -23,7 +23,7 @@ export default function CreateTrip() {
                 <li>From the home screen, tap
                     <span className={styles.calloutWithIcon}>
                       <Icon name="diving-scuba-flag" style={{height: 16, width: 16}}/>
-                      My Dive Centres
+                      My Centres
                     </span>
                     in the bottom menu.
                   </li>
