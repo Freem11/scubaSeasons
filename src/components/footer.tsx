@@ -75,6 +75,9 @@ export default function Footer() {
           </div>
           <div className={styles.footerBottom}>
             <div>© 2026 Scuba SEAsons. All rights reserved.</div>
+            <Link to={'/privacy'} className={styles.footerLink}>
+              {'Privacy Policy'}
+            </Link>
           </div>
         </div>
       </div>
