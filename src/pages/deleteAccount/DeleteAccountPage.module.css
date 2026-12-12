@@ -1,0 +1,104 @@
+.page {
+  min-height: 100vh;
+
+  & * {
+    box-sizing: border-box;
+  }
+}
+
+.headerBackground {
+  background-color: #0173e6;
+  width: 100%;
+  height: 82px;
+  margin-bottom: 40px;
+}
+
+.header {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.header h1 {
+  font-size: 2.25rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  color: #1a202c;
+}
+
+.header p {
+  font-size: 1.05rem;
+  color: #4a5568;
+  margin-bottom: 0.75rem;
+  text-wrap: pretty;
+}
+
+.content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.card {
+  padding: 1.5rem;
+  background: #ffffff;
+  border-radius: 12px;
+  border: 1px solid #35475a33;
+  scroll-margin-top: 6rem;
+}
+
+.card:not(:last-child) {
+  margin-bottom: 1.5rem;
+}
+
+.sectionTitle {
+  font-size: 1.4rem;
+  color: #1a202c;
+  margin-bottom: 0.75rem;
+}
+
+.subheading {
+  font-size: 1.05rem;
+  color: #1a202c;
+  margin: 1.25rem 0 0.5rem 0;
+}
+
+.paragraph {
+  color: #4a5568;
+  line-height: 1.6;
+  margin-bottom: 0.5rem;
+  text-wrap: pretty;
+}
+
+.list {
+  margin: 0.5rem 0;
+  padding-left: 1.2rem;
+}
+
+.list li {
+  color: #4a5568;
+  line-height: 1.6;
+  margin-bottom: 0.35rem;
+  text-wrap: pretty;
+}
+
+.link {
+  color: #0073e6;
+  text-decoration: underline;
+}
+
+.toConfirm {
+  background-color: #fef3c7;
+  color: #92400e;
+  padding: 0 0.2rem;
+  border-radius: 4px;
+}
+
+@media (max-width: 768px) {
+  .header h1 {
+    font-size: 1.75rem;
+  }
+
+  .card {
+    padding: 1rem;
+  }
+}

@@ -21,9 +21,9 @@ export default function AddDiveSite() {
                   <li>From the home screen, tap
                     <span className={styles.calloutWithIcon}>
                       <Icon name="anchor-plus" style={{height: 16, width: 16}}/>
-                      Site Add
+                      Contribute
                     </span>
-                    in the bottom menu.
+                    in the bottom menu, then tap <b>Add a dive site</b>.
                   </li>
                   <li>
                     Add site name, then location by either dropping a pin on the map or using your current location.
