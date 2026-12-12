@@ -37,11 +37,11 @@ export default function BecomePartner() {
                     Select
                     <span className={styles.calloutWithIcon}>
                       <Icon name="settings" style={{height: 16, width: 16}}/>
-                      Open Settings
+                      Settings
                     </span>
                     from the menu.
                   </li>
-                  <li>Tap <b>Request upgrade to Partner Account</b>.</li>
+                  <li>Under <b>Account Type</b>, tap <b>Diver Account</b>.</li>
                   <li>Fill out the form with your business details and tap submit.</li>
                 </ol>
                 <div className={styles.gifContainer}>
