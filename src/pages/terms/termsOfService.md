@@ -1,6 +1,6 @@
 # Terms of Service for Scuba SEAsons
 
-**Effective Date:** [[TO CONFIRM: effective date]]
+**Effective Date:** January 1, 2027
 
 These Terms of Service ("Terms") are the agreement between you and Scuba SEAsons ("we," "our," or "us") for your use of the Scuba SEAsons mobile app and website (https://www.scubaseasons.com), together the "Service." When you use the Service, you agree to these Terms. If you do not agree, do not use the Service.
 
@@ -19,7 +19,7 @@ These Terms of Service ("Terms") are the agreement between you and Scuba SEAsons
 
 - **Basic Use (No Account Required):** You may browse public content, such as dive sites and sea life photos, without an account.
 - **Account Types:** Diver Accounts, Dive Centre Partner and Staff Accounts, and Researcher Accounts. The Privacy Policy describes each type.
-- **Minimum Age:** You must be at least [[TO CONFIRM: minimum age]] years old to use the Service.
+- **Minimum Age:** You must be at least 10 years old to use the Service.
 - **Your Account Is Your Responsibility:** Give true information when you register. Keep your sign-in details secret. You are responsible for what is done with your account. Tell us immediately at support@scubaseasons.com if you think that another person uses your account.
 - **Dive Centre Partner Accounts:** A Partner account must represent a diving business that takes divers out diving. We examine each request and can refuse it. A Partner is responsible for its Staff Accounts and for the trips and log certifications made with them.
 - **Researcher Accounts:** A Researcher can use study data only for the study that each participant accepted, and must obey the law and the terms of the wearable partners that apply to the data.
@@ -28,7 +28,7 @@ These Terms of Service ("Terms") are the agreement between you and Scuba SEAsons
 
 - **Your Content:** "Your Content" is all that you add to the Service: sea life photos, dive sites, dive site condition reports (reviews), marine life sightings, Dive Stories, comments, your profile name, bio, and photo, your dive logs, and, for Partners, business profiles and dive trips.
 - **You Own Your Content:** These Terms do not give us ownership of Your Content.
-- **The Licence You Give Us:** You give us a worldwide, non-exclusive, royalty-free licence to store, copy, change the format of, show, and distribute Your Content, as necessary to operate, show, and improve the Service. This licence includes the uses that the Privacy Policy describes: for example, the photos that you upload can be used to build and improve our own species identification model. We do not use data from your wearables or dive computers, or your dive logs, to train AI models. [[TO CONFIRM: whether we can show user photos outside the Service, for example on social media]]
+- **The Licence You Give Us:** You give us a worldwide, non-exclusive, royalty-free licence to store, copy, change the format of, show, and distribute Your Content, as necessary to operate, show, and improve the Service. This licence includes the uses that the Privacy Policy describes: for example, the photos that you upload can be used to build and improve our own species identification model. We do not use data from your wearables or dive computers, or your dive logs, to train AI models. This licence also lets us show Your Content, with your user name, on our website and on our social media accounts to promote the Service.
 - **What Is Public:** Content that you publish (sea life photos with your user name, dive sites, dive site condition reports, Dive Stories, comments, and your profile) is public. Anyone can see it, also without an account. The Privacy Policy tells who can see each type of data.
 - **How Long the Licence Lasts:** The licence for an item ends when that item is deleted from the Service. If you choose "Anonymize" when you delete your account, the content stays in the Service without a link to your profile, and the licence continues for that content. Section 6 of the Privacy Policy tells what stays and what is deleted.
 - **Your Promises About Your Content:** You made the content or you have the right to share it. It does not break a law or the rights of another person (for example copyright or privacy). It is true to the best of your knowledge: a real dive site, a real sighting, your own experience.
@@ -93,14 +93,14 @@ The Privacy Policy (https://www.scubaseasons.com/privacy) tells how we collect, 
 
 - **Diving:** To the extent that the law allows, we are not liable for injury, death, loss, or damage that results from a dive, from dive travel, or from a decision that you make with information from the Service.
 - **Other Loss:** To the extent that the law allows, we are not liable for indirect or consequential loss, or for loss of data. Keep your own copy of your dive logs and photos.
-- **Maximum Amount:** To the extent that the law allows, our total liability to you is limited to the larger of these two amounts: the amount that you paid us in the 12 months before the event, or [[TO CONFIRM: liability cap amount]].
+- **Maximum Amount:** To the extent that the law allows, our total liability to you is limited to the larger of these two amounts: the amount that you paid us in the 12 months before the event, or $100.
 - **Your Legal Rights:** Nothing in these Terms removes a right that the law of your country gives you as a consumer, or limits a liability that the law does not let us limit.
 - **Claims Caused by You:** To the extent that the law allows, if another person makes a claim against us because of Your Content or because you broke these Terms, you are responsible for the cost of that claim.
 
 ## 13. Governing Law & Disputes
 
 - **Talk to Us First:** If you have a complaint, e-mail support@scubaseasons.com. We will try to solve it with you.
-- **Governing Law:** [[TO CONFIRM: governing law and courts]]
+- **Governing Law:** The laws of the Province of Alberta and the federal laws of Canada applicable therein govern these Terms.
 - **Consumers:** If you are a consumer, the mandatory consumer law of the country where you live also protects you.
 
 ## 14. General
