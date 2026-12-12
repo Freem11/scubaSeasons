@@ -1,4 +1,5 @@
 import { useMediaQuery } from "react-responsive";
+import { Link } from "react-router-dom";
 
 import Tabs from "../../../components/tabs/Tabs.tsx";
 import Icon from "../../../icons/Icon.tsx";
@@ -9,7 +10,12 @@ export default function DeleteAccount() {
 
   return (
     <div>
-      <p>{"You can delete your Scuba SEAsons account and all associated personal data by following these steps:"}</p>
+      <p>{"You can delete your Scuba SEAsons account in the app. The steps are below."}</p>
+      <p>
+        {"The page "}
+        <Link to="/delete-account">Disconnect and delete</Link>
+        {" tells you what is deleted, what is kept, and how to ask for the deletion without the app."}
+      </p>
       <Tabs
         tabs={[
           {
