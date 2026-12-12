@@ -4,7 +4,7 @@
 
 These Terms of Service ("Terms") are the agreement between you and Scuba SEAsons ("we," "our," or "us") for your use of the Scuba SEAsons mobile app and website (https://www.scubaseasons.com), together the "Service." When you use the Service, you agree to these Terms. If you do not agree, do not use the Service.
 
-**Who We Are:** Scuba SEAsons is operated by [[TO CONFIRM: operator's legal name and country]].
+**Who We Are:** Scuba SEAsons is operated by Matthew Freeman.
 
 ## 1. What Scuba SEAsons Is, and What It Is Not
 
