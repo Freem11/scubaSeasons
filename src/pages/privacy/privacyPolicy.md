@@ -1,10 +1,10 @@
 # Privacy Policy for Scuba SEAsons
 
-**Effective Date:** [[TO CONFIRM: effective date]]
+**Effective Date:** January 1, 2027
 
 Scuba SEAsons ("we," "our," or "us") respects your privacy and is committed to protecting your personal information, underwater media, and dive telemetry. This Privacy Policy explains how we collect, use, store, share, export, anonymize, and delete data when you use the Scuba SEAsons mobile app and website (https://scubaseasons.com).
 
-**Who We Are:** Scuba SEAsons is operated by [[TO CONFIRM: operator's legal name and country]].
+**Who We Are:** Scuba SEAsons is operated by Matthew Freeman.
 
 ## 1. Account Types & Optional Data Collection
 
@@ -13,11 +13,11 @@ Some features in this policy (the Garmin Connect link, Researcher and Staff acco
 You can use Scuba SEAsons without creating an account, or register for a role-specific account depending on how you participate in the diving community:
 
 - **Basic Use (No Account Required):** You may browse public content, such as dive sites and sea life photos, without registering or providing personal identifiers.
-- **Diver Accounts:** Allow individual divers to log dives, submit dive site condition reports and marine life sightings, upload underwater photos [[TO CONFIRM: "and videos"]], and sync data across devices.
+- **Diver Accounts:** Allow individual divers to log dives, submit dive site condition reports and marine life sightings, upload underwater photos, and sync data across devices.
 - **Opt-In Wearable & Dive Computer Sync:** Creating an account does not automatically import your dive computer data. Connecting a dive computer by Bluetooth, or a third-party wearable service (such as Garmin Connect or Suunto), is strictly optional and only occurs when you explicitly enable and authorize the connection.
 - **Dive Centre Partner & Staff Accounts:** Registered dive centres ("Partners") may create business profiles to list, promote, and manage bookings for dive trips, and digitally verify or certify diver logbook entries. Partners may also invite authorized employees or instructors to linked Staff Accounts to act as agents of the dive centre for log certifications and trip operations.
 - **Researcher Accounts:** Verified marine scientists, academic institutions, and citizen-science leads may use Researcher Accounts to access specialized analytical tools and invite Scuba SEAsons users to participate in structured research studies.
-- **Minimum Age:** Scuba SEAsons is not intended for anyone under [[TO CONFIRM: minimum age]]. If we learn that we hold a child's personal information, we will delete it.
+- **Minimum Age:** Scuba SEAsons is not intended for anyone under the age of 10. If we learn that we hold a child's personal information, we will delete it.
 
 ## 2. Information We Collect, Photo-Log Synchronization & Telemetry Handling
 
@@ -38,7 +38,7 @@ Depending on your account type and the features you choose to use, we process th
 - **Diagnostics:** If a dive computer connection fails, you can choose to e-mail us a technical log of the Bluetooth connection. Our server logs, which we use to run the service and fix errors, can contain your user ID, push token, and notification text.
 - **Data Kept on Your Phone:** The app keeps your sign-in session, paired dive computer, last 10 raw dive downloads, and export files on your phone.
 - **No Advertising or Tracking:** We show no ads, use no analytics or advertising tools, and do not track you across apps or websites owned by other companies.
-- **Storage, Security & Attribution:** All wearable telemetry and personal data are transmitted over encrypted connections (HTTPS/TLS) and stored securely on our servers. Your raw dive logs and depth charts remain private to your account unless you explicitly share a Dive Story or enroll in a research study. [[TO CONFIRM: the sentence before this note]] Where required by partner brand guidelines (including Garmin), displayed or derived dive metrics include appropriate source and device attribution. We never sell, rent, or sublicense your personal information, API tokens, or wearable telemetry to third parties or advertising networks.
+- **Storage, Security & Attribution:** All wearable telemetry and personal data are transmitted over encrypted connections (HTTPS/TLS) and stored securely on our servers. Your raw dive logs and depth charts remain private to your account unless you explicitly share your data as part of a research study conducted using the Scuba SEAsons app. Where required by partner brand guidelines (including Garmin), displayed or derived dive metrics include appropriate source and device attribution. We never sell, rent, or sublicense your personal information, API tokens, or wearable telemetry to third parties or advertising networks.
 
 ## 3. User-Controlled Data Sharing, Public Content & Service Providers
 
@@ -55,8 +55,8 @@ Scuba SEAsons strictly controls how data is shared across account types:
   - **Google Gemini:** our AI features (see section 4).
   - **Expo:** push notifications (receives your push token and the message text) and app updates (receives technical data such as the app version).
   - **Suunto and Garmin, when you link them:** receive your authorization and send us your dive data.
-  - **Brevo:** runs the sign-up form on our website and receives the e-mail address you give there. The website uses no analytics and sets no cookies of its own. [[TO CONFIRM: how the Video Converter handles video files]]
-- **Where Your Data Is Stored:** Our main database is in [[TO CONFIRM: database region]]. Our providers can process your data in other countries, where privacy laws can differ.
+  - **Brevo:** runs the sign-up form on our website and receives the e-mail address you give there. The website uses no analytics and sets no cookies of its own. The Video Converter on our website works in your browser. Your video file is not sent to our servers, and we do not store it. The tool makes a new photo file with the date, the time, and the time zone that the app needs.
+- **Where Your Data Is Stored:** Our main database is in the United States (Northern California). Our providers can process your data in other countries, where privacy laws can differ.
 - **Legal Requests & Business Transfers:** We disclose personal information when the law requires it. If Scuba SEAsons is sold, merged, or transferred, your data moves to the new operator, who must protect it as this policy describes.
 
 ## 4. Artificial Intelligence (AI) Transparency Statement
@@ -64,9 +64,9 @@ Scuba SEAsons strictly controls how data is shared across account types:
 This statement tells you which AI Scuba SEAsons uses, why, and what data it receives.
 
 - **AI-Written Dive Site & Species Information:** When a dive site or a species has no description yet, our server asks Google Gemini to write a short one. Gemini receives only the dive site name and its coordinates, or the species name. It receives no account data. We save the description and show it to all users.
-- **Species Suggestions for Your Sea Life Photos (being released):** When you ask for a suggestion, our server sends that photo and the list of species already recorded at its dive site to Google Gemini, which returns up to three likely species. Because the photo is your content, this happens only after you give explicit consent in the app. You can withdraw your consent at any time in [[TO CONFIRM: name of the Settings control]]. After that, no photo is sent.
+- **Species Suggestions for Your Sea Life Photos (being released):** When you ask for a suggestion, our server sends that photo and the list of species already recorded at its dive site to Google Gemini, which returns up to three likely species. Because the photo is your content, this happens only when you ask for a suggestion for that photo. To stop, do not ask for more suggestions. Then no photo is sent.
 - **What AI Does Not Receive:** Your wearable data, dive computer logs, and dive profiles (including Garmin Connect and Suunto data) are never sent to AI tools.
-- **Google's Use of This Content:** [[TO CONFIRM: how Google keeps and uses this content]]
+- **Google's Use of This Content:** We use the paid Gemini API. Under its terms, Google does not use the content that we send, or the answers, to improve its products. Google keeps a log of this content for a limited time, only to find and prevent misuse, and can store it for a short time in any country where Google has facilities. [[TO CONFIRM: billing is on for the Google project of the Gemini key]]
 - **No AI Model Training on Wearable Data or Dive Logs:** We do not use data from your wearables or dive computers (including Garmin Connect or Suunto data), or your dive logs, to train, fine-tune, evaluate, or improve artificial intelligence (AI) or machine learning models. This is our own commitment. The photos that you upload can be used to build and improve our own species identification model.
 
 ## 5. Exporting Your Data (Data Portability) & Your Rights
@@ -75,7 +75,7 @@ You own your dive logs and submitted records and may export them at any time dir
 
 - **Diver Exports:** Dive logs are exportable in standard UDDF (Universal Dive Data Format); dive site condition reports and photo records (including matched depth and temperature data) are exportable in structured JSON format. You can also save your photo files to a folder on your phone.
 - **Researcher Study Exports:** Verified Researcher Accounts may export aggregated or participant-authorized study datasets exclusively for accounts that have explicitly accepted an invitation to their study.
-- **Your Rights:** You can see and correct your profile in the app, and ask us for a copy of the personal information we hold about you. You can withdraw your consent at any time: disconnect a service, turn off a phone permission, leave a research study, or withdraw AI consent. You can delete your account (section 6). To use a right, contact us (section 7).
+- **Your Rights:** You can see and correct your profile in the app, and ask us for a copy of the personal information we hold about you. You can withdraw your consent at any time: disconnect a service, turn off a phone permission, leave a research study, or stop asking for AI suggestions. You can delete your account (section 6). To use a right, contact us (section 7).
 - **Users in the EU and the UK:** You can also object to or restrict our processing, and complain to your country's data protection authority.
 - **Users in Canada:** You can complain to the Office of the Privacy Commissioner of Canada or to the privacy commissioner of your province.
 
@@ -90,10 +90,10 @@ You retain full control over your connected third-party accounts and stored data
 
 **Account Deletion Options:** When you delete your account, your profile (including the access tokens of linked services), your sign-in, and your notifications are always deleted, and any Staff permissions linked to a Partner account are removed. For your content, the "Account Deletion" page has three rows: My Dive Stories, My Imported Dive Logs, and My Sea Life Photos. For each row, choose:
 
-- **Anonymize (the default):** The content stays in Scuba SEAsons, so the diving and scientific communities continue to benefit from it, but it is no longer linked to a profile, a name, or an e-mail address. Photo files and the text of your Dive Stories stay as you made them, so they can still contain details that identify you. [[TO CONFIRM: the default for imported dive logs]]
+- **Anonymize (the default):** The content stays in Scuba SEAsons, so the diving and scientific communities continue to benefit from it, but it is no longer linked to a profile, a name, or an e-mail address. Photo files and the text of your Dive Stories stay as you made them, so they can still contain details that identify you.
 - **Delete:** The content of that row is permanently deleted.
 
-[[TO CONFIRM: what deletion does to comments, likes, follows, submitted dive sites, and shared photo files]]
+Your comments, your likes, and the dive sites that you submitted also stay in Scuba SEAsons, without a link to your profile. Your follows are deleted. If you choose Delete for your photos, a photo file that another record still uses (for example, the main photo of a dive site or of a species) is kept. [[TO CONFIRM: the database does this to comments, likes, follows, and submitted dive sites]]
 
 **Garmin Connect Data:** Data that we received from Garmin Connect is always deleted with your account, whatever you choose for the three rows.
 
@@ -102,9 +102,9 @@ You retain full control over your connected third-party accounts and stored data
 - **In-App:** Go to Settings > Delete Account. Choose Anonymize or Delete for each row, then tap Delete and confirm.
 - **Via Web (No App Login Required):** Visit https://www.scubaseasons.com/delete-account or e-mail support@scubaseasons.com with the subject line "Account Deletion Request" from your registered e-mail address. Tell us Anonymize or Delete for each row. If you do not choose, we apply the defaults.
 
-**Deletion Timeline:** In the app, the deletion happens immediately. For a request by e-mail or web form, we delete or anonymize your account and personal data in our active systems within 14 days. Copies in our backups are removed within [[TO CONFIRM: backup period]].
+**Deletion Timeline:** In the app, the deletion happens immediately. For a request by e-mail or web form, we delete or anonymize your account and personal data in our active systems within 14 days. We do not keep backup copies of the database, so no copy stays in a backup. To keep your own copy, export your data before you delete your account (section 5).
 
-**How Long We Keep Data:** We keep your account data and content, including data from connected services, while you have an account or until you delete it as described above. Server logs are kept for [[TO CONFIRM: server log period]].
+**How Long We Keep Data:** We keep your account data and content, including data from connected services, while you have an account or until you delete it as described above. Server logs are kept for 24 hours.
 
 ## 7. Changes to This Policy & Contact Us
 
@@ -114,6 +114,6 @@ If you have questions about this Privacy Policy or your data rights, contact:
 
 Scuba SEAsons
 
-Email: support@scubaseasons.com [[TO CONFIRM: contact address]]
+Email: support@scubaseasons.com
 
 Website: https://scubaseasons.com
