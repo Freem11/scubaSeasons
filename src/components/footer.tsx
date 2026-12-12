@@ -78,6 +78,12 @@ export default function Footer() {
             <Link to={'/privacy'} className={styles.footerLink}>
               {'Privacy Policy'}
             </Link>
+            <Link to={'/terms'} className={styles.footerLink}>
+              {'Terms of Service'}
+            </Link>
+            <a href="mailto:support@scubaseasons.com" className={styles.footerLink}>
+              {'support@scubaseasons.com'}
+            </a>
           </div>
         </div>
       </div>

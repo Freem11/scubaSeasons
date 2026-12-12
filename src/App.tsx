@@ -10,6 +10,7 @@ import Suunto from './pages/Suunto/Suunto.tsx';
 import DeleteAccountPage from './pages/deleteAccount/DeleteAccountPage.tsx';
 import VideoSandbox from './pages/videoToPhoto/index.tsx';
 import PrivacyPolicy from './pages/privacy/PrivacyPolicy.tsx';
+import TermsOfService from './pages/terms/TermsOfService.tsx';
 import { isMobile } from 'react-device-detect';
 
 // Helper component that scrolls to top on route change
@@ -35,6 +36,7 @@ function App() {
         <Route path="/Suunto" element={<Suunto />} />
         <Route path="/delete-account" element={<DeleteAccountPage />} />
         <Route path="/privacy" element={<PrivacyPolicy />} />
+        <Route path="/terms" element={<TermsOfService />} />
         <Route
           path="/VideoConverter"
           element={
