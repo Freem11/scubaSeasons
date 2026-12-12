@@ -1,4 +1,5 @@
 import { useMediaQuery } from "react-responsive";
+import { Link } from "react-router-dom";
 
 import Tabs from "../../../components/tabs/Tabs.tsx";
 import Icon from "../../../icons/Icon.tsx";
@@ -9,7 +10,12 @@ export default function DeleteAccount() {
 
   return (
     <div>
-      <p>{"You can delete your Scuba SEAsons account and all associated personal data by following these steps:"}</p>
+      <p>{"You can delete your Scuba SEAsons account in the app. The steps are below."}</p>
+      <p>
+        {"The page "}
+        <Link to="/delete-account">Disconnect and delete</Link>
+        {" tells you what is deleted, what is kept, and how to ask for the deletion without the app."}
+      </p>
       <Tabs
         tabs={[
           {
@@ -37,12 +43,13 @@ export default function DeleteAccount() {
                     Select
                     <span className={styles.calloutWithIcon}>
                       <Icon name="settings" style={{height: 16, width: 16}}/>
-                      Open Settings
+                      Settings
                     </span>
                     from the menu.
                   </li>
-                  <li>Scroll down to the bottom and tap <b>Delete account.</b></li>
-                  <li>Confirm your choice in the dialog window.</li>
+                  <li>Scroll down to <b>Danger Zone</b> and tap <b>Delete Account</b>.</li>
+                  <li>On the <b>Account Deletion</b> page, select <b>Anonymize</b> or <b>Delete</b> for each row.</li>
+                  <li>Tap <b>Delete</b>, then confirm.</li>
                 </ol>
                 <div className={styles.gifContainer}>
                 <video

@@ -7,6 +7,7 @@ import Home from "./pages/Home";
 import FAQ from "./pages/faq/FAQ.tsx";
 import Support from './pages/support/Support.tsx';
 import Suunto from './pages/Suunto/Suunto.tsx';
+import DeleteAccountPage from './pages/deleteAccount/DeleteAccountPage.tsx';
 import VideoSandbox from './pages/videoToPhoto/index.tsx';
 import PrivacyPolicy from './pages/privacy/PrivacyPolicy.tsx';
 import { isMobile } from 'react-device-detect';
@@ -32,6 +33,7 @@ function App() {
         <Route path="/faq" element={<FAQ />} />
         <Route path="/support" element={<Support />} />
         <Route path="/Suunto" element={<Suunto />} />
+        <Route path="/delete-account" element={<DeleteAccountPage />} />
         <Route path="/privacy" element={<PrivacyPolicy />} />
         <Route
           path="/VideoConverter"
