@@ -38,7 +38,7 @@ Depending on your account type and the features you choose to use, we process th
 - **Diagnostics:** If a dive computer connection fails, you can choose to e-mail us a technical log of the Bluetooth connection. Our server logs, which we use to run the service and fix errors, can contain your user ID, push token, and notification text.
 - **Data Kept on Your Phone:** The app keeps your sign-in session, paired dive computer, last 10 raw dive downloads, and export files on your phone.
 - **No Advertising or Tracking:** We show no ads, use no analytics or advertising tools, and do not track you across apps or websites owned by other companies.
-- **Storage, Security & Attribution:** All wearable telemetry and personal data are transmitted over encrypted connections (HTTPS/TLS) and stored securely on our servers. Your raw dive logs and depth charts remain private to your account unless you explicitly share your data as part of a research study conducted using the Scuba SEAsons app. Where required by partner brand guidelines (including Garmin), displayed or derived dive metrics include appropriate source and device attribution. We never sell, rent, or sublicense your personal information, API tokens, or wearable telemetry to third parties or advertising networks.
+- **Storage, Security & Attribution:** All wearable telemetry and personal data are transmitted over encrypted connections (HTTPS/TLS) and stored securely on our servers. Your raw dive logs and depth charts remain private to your account unless you explicitly share your data as part of a research study conducted using the Scuba SEAsons app. Where required by partner brand guidelines (including Garmin), displayed or derived dive metrics include appropriate source and device attribution. When you use Scuba SEAsons, you submit your data to Scuba SEAsons, not to Garmin. Garmin has no responsibility or liability for data that Scuba SEAsons collects, processes, or stores. We never sell, rent, or sublicense your personal information, API tokens, or wearable telemetry to third parties or advertising networks.
 
 ## 3. User-Controlled Data Sharing, Public Content & Service Providers
 
@@ -55,6 +55,7 @@ Scuba SEAsons strictly controls how data is shared across account types:
   - **Google Gemini:** our AI features (see section 4).
   - **Expo:** push notifications (receives your push token and the message text) and app updates (receives technical data such as the app version).
   - **Suunto and Garmin, when you link them:** receive your authorization and send us your dive data.
+  - **timeapi.io and WorldTimeAPI:** give the app the current time when you open the Device Sync screen, to set the clock offset of your photos. They receive the request from your phone (with its IP address) and no account data.
   - **Brevo:** runs the sign-up form on our website and receives the e-mail address you give there. The website uses no analytics and sets no cookies of its own. The Video Converter on our website works in your browser. Your video file is not sent to our servers, and we do not store it. The tool makes a new photo file with the date, the time, and the time zone that the app needs.
 - **Where Your Data Is Stored:** Our main database is in the United States (Northern California). Our providers can process your data in other countries, where privacy laws can differ.
 - **Legal Requests & Business Transfers:** We disclose personal information when the law requires it. If Scuba SEAsons is sold, merged, or transferred, your data moves to the new operator, who must protect it as this policy describes.
@@ -116,4 +117,4 @@ Scuba SEAsons
 
 Email: support@scubaseasons.com
 
-Website: https://scubaseasons.com
+Website: https://www.scubaseasons.com

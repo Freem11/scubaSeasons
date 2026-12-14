@@ -81,6 +81,9 @@ export default function Footer() {
             <Link to={'/terms'} className={styles.footerLink}>
               {'Terms of Service'}
             </Link>
+            <Link to={'/delete-account'} className={styles.footerLink}>
+              {'Delete Account'}
+            </Link>
             <a href="mailto:support@scubaseasons.com" className={styles.footerLink}>
               {'support@scubaseasons.com'}
             </a>
