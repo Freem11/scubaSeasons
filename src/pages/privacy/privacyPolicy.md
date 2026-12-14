@@ -24,7 +24,7 @@ You can use Scuba SEAsons without creating an account, or register for a role-sp
 Depending on your account type and the features you choose to use, we process the following categories of data:
 
 - **Account, Business & Verification Information:** Your name and e-mail address (given at sign-up, or by Google or Apple sign-in), authentication identifiers, a push notification token, your profile name, bio, and photo, and, for Partner, Staff, or Researcher accounts, organizational affiliations, instructor or centre credentials, and role permissions.
-- **Wearable & Dive Computer Telemetry (Opt-In):** When you explicitly connect a wearable account or download dives from your dive computer [[TO CONFIRM: "or import a dive log file"]], we import, parse, and store the following, when your device records them:
+- **Wearable & Dive Computer Telemetry (Opt-In):** When you explicitly connect a wearable account, download dives from your dive computer, or import a dive log file, we import, parse, and store the following, when your device records them:
   - Depth profiles, ascent/descent rates, and dive duration curves
   - Water temperature readings
   - GPS entry and exit coordinates and dive site locations
@@ -66,7 +66,7 @@ This statement tells you which AI Scuba SEAsons uses, why, and what data it rece
 - **AI-Written Dive Site & Species Information:** When a dive site or a species has no description yet, our server asks Google Gemini to write a short one. Gemini receives only the dive site name and its coordinates, or the species name. It receives no account data. We save the description and show it to all users.
 - **Species Suggestions for Your Sea Life Photos (being released):** When you ask for a suggestion, our server sends that photo and the list of species already recorded at its dive site to Google Gemini, which returns up to three likely species. Because the photo is your content, this happens only when you ask for a suggestion for that photo. To stop, do not ask for more suggestions. Then no photo is sent.
 - **What AI Does Not Receive:** Your wearable data, dive computer logs, and dive profiles (including Garmin Connect and Suunto data) are never sent to AI tools.
-- **Google's Use of This Content:** We use the paid Gemini API. Under its terms, Google does not use the content that we send, or the answers, to improve its products. Google keeps a log of this content for a limited time, only to find and prevent misuse, and can store it for a short time in any country where Google has facilities. [[TO CONFIRM: billing is on for the Google project of the Gemini key]]
+- **Google's Use of This Content:** We use the paid Gemini API. Under its terms, Google does not use the content that we send, or the answers, to improve its products. Google keeps a log of this content for a limited time, only to find and prevent misuse, and can store it for a short time in any country where Google has facilities.
 - **No AI Model Training on Wearable Data or Dive Logs:** We do not use data from your wearables or dive computers (including Garmin Connect or Suunto data), or your dive logs, to train, fine-tune, evaluate, or improve artificial intelligence (AI) or machine learning models. This is our own commitment. The photos that you upload can be used to build and improve our own species identification model.
 
 ## 5. Exporting Your Data (Data Portability) & Your Rights
@@ -93,7 +93,7 @@ You retain full control over your connected third-party accounts and stored data
 - **Anonymize (the default):** The content stays in Scuba SEAsons, so the diving and scientific communities continue to benefit from it, but it is no longer linked to a profile, a name, or an e-mail address. Photo files and the text of your Dive Stories stay as you made them, so they can still contain details that identify you.
 - **Delete:** The content of that row is permanently deleted.
 
-Your comments, your likes, and the dive sites that you submitted also stay in Scuba SEAsons, without a link to your profile. Your follows are deleted. If you choose Delete for your photos, a photo file that another record still uses (for example, the main photo of a dive site or of a species) is kept. [[TO CONFIRM: the database does this to comments, likes, follows, and submitted dive sites]]
+Your comments, your likes, your follows, and the dive sites that you submitted also stay in Scuba SEAsons, without a link to your profile. If you choose Delete for your photos, a photo file that another record still uses (for example, the main photo of a dive site or of a species) is kept.
 
 **Garmin Connect Data:** Data that we received from Garmin Connect is always deleted with your account, whatever you choose for the three rows.
 
