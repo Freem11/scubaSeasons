@@ -56,13 +56,8 @@ export const PAGE_SECTIONS: ContentSection[] = [
           "The app removes the access token of the brand from your Scuba SEAsons profile.",
           "Scuba SEAsons imports no more dives from that account.",
           "If the brand does not confirm the end of the access, the app tells you. The token is removed from Scuba SEAsons in each case. Then remove Scuba SEAsons in your account at the brand too.",
-          "The dives that are already in your Scuba SEAsons logbook stay. To remove them, delete your account with the Delete choice for My Imported Dive Logs (section 2). [[TO CONFIRM: a way to delete imported dive logs and keep the account]]",
+          "The dives that are already in your Scuba SEAsons logbook stay. To remove them, delete your account with the Delete choice for My Imported Dive Logs (section 2).",
         ],
-      },
-      { kind: "subheading", text: "From the side of the brand" },
-      {
-        kind: "paragraph",
-        text: "You can also end the access of Scuba SEAsons in the settings of your account at the brand. [[TO CONFIRM: the exact menu names in the Suunto app]]",
       },
       { kind: "subheading", text: "A dive computer paired by Bluetooth" },
       {
@@ -72,7 +67,7 @@ export const PAGE_SECTIONS: ContentSection[] = [
       { kind: "subheading", text: "Garmin Connect" },
       {
         kind: "paragraph",
-        text: "A connection to Garmin Connect is planned. It is not in the released app today. When you connect a Garmin account, you disconnect it in the same place: Settings > Connected Services > Disconnect. You can then also remove the access of Scuba SEAsons in your Garmin Connect account. [[TO CONFIRM: the menu path in Garmin Connect]] Data that we received from Garmin Connect is always deleted with your account, whatever you choose for the three rows. [[TO CONFIRM: what happens to the dives received from Garmin Connect when you disconnect]]",
+        text: "A connection to Garmin Connect is planned. It is not in the released app today. When you connect a Garmin account, you disconnect it in the same place: Settings > Connected Services > Disconnect. Data that we received from Garmin Connect is always deleted with your account, whatever you choose for the three rows.",
       },
     ],
   },
@@ -131,7 +126,7 @@ export const PAGE_SECTIONS: ContentSection[] = [
         items: [
           "Delete for My Imported Dive Logs: your dive logs are deleted.",
           "Delete for My Dive Stories: your dive stories are deleted.",
-          "Delete for My Sea Life Photos: the records of your sea life photos and their image files are deleted. This choice is released in steps. [[TO CONFIRM: the date when this choice is active on the server]] Until then, the app can show an error when you select it. Then your account is not deleted: write to support@scubaseasons.com.",
+          "Delete for My Sea Life Photos: the records of your sea life photos and their image files are deleted. This choice is released in steps. Until it is active for your account, the app can show an error when you select it. Then your account is not deleted: write to support@scubaseasons.com.",
           "Anonymize: the content stays in Scuba SEAsons. It is no longer linked to a profile, a name or an e-mail address. We do not change the content itself. Photo files and the text of your dive stories stay as you made them, so they can still contain details that identify you.",
         ],
       },
@@ -139,7 +134,7 @@ export const PAGE_SECTIONS: ContentSection[] = [
       {
         kind: "list",
         items: [
-          "Photos of a dive story: when you delete your dive stories, image files that you added to those stories can stay on our servers. We are correcting this. Until then, write to support@scubaseasons.com and ask us to remove them. [[TO CONFIRM: the date of the correction]]",
+          "Photos of a dive story: when you delete your dive stories with your account, image files that you added to those stories can stay on our servers. To remove them first, edit each dive story in the app, remove its photos on the Photos screen, and save the story. You can also write to support@scubaseasons.com and ask us to remove them.",
         ],
       },
       { kind: "subheading", text: "What is kept" },
