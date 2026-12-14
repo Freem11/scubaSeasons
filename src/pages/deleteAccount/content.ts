@@ -72,7 +72,7 @@ export const PAGE_SECTIONS: ContentSection[] = [
       { kind: "subheading", text: "Garmin Connect" },
       {
         kind: "paragraph",
-        text: "A connection to Garmin Connect is planned. It is not in the released app today. When you connect a Garmin account, you disconnect it in the same place: Settings > Connected Services > Disconnect. You can then also remove the access of Scuba SEAsons in your Garmin Connect account. [[TO CONFIRM: the menu path in Garmin Connect]] [[TO CONFIRM: what happens to the dives received from Garmin Connect when you disconnect, and when you delete your account]]",
+        text: "A connection to Garmin Connect is planned. It is not in the released app today. When you connect a Garmin account, you disconnect it in the same place: Settings > Connected Services > Disconnect. You can then also remove the access of Scuba SEAsons in your Garmin Connect account. [[TO CONFIRM: the menu path in Garmin Connect]] Data that we received from Garmin Connect is always deleted with your account, whatever you choose for the three rows. [[TO CONFIRM: what happens to the dives received from Garmin Connect when you disconnect]]",
       },
     ],
   },
@@ -106,7 +106,7 @@ export const PAGE_SECTIONS: ContentSection[] = [
       { kind: "subheading", text: "Without the app" },
       {
         kind: "paragraph",
-        text: "If you cannot use the app, send an e-mail to support@scubaseasons.com from the e-mail address of your account. Use the subject \"Account Deletion Request\". Tell us Anonymize or Delete for each of the three rows. [[TO CONFIRM: the time limit for a request by e-mail (proposed: 14 days)]]",
+        text: "If you cannot use the app, send an e-mail to support@scubaseasons.com from the e-mail address of your account. Use the subject \"Account Deletion Request\". Tell us Anonymize or Delete for each of the three rows. We delete or anonymize your account and your personal data within 14 days.",
       },
     ],
   },
@@ -132,7 +132,7 @@ export const PAGE_SECTIONS: ContentSection[] = [
           "Delete for My Imported Dive Logs: your dive logs are deleted.",
           "Delete for My Dive Stories: your dive stories are deleted.",
           "Delete for My Sea Life Photos: the records of your sea life photos and their image files are deleted. This choice is released in steps. [[TO CONFIRM: the date when this choice is active on the server]] Until then, the app can show an error when you select it. Then your account is not deleted: write to support@scubaseasons.com.",
-          "Anonymize: the content stays in Scuba SEAsons. It is no longer linked to a profile, a name or an e-mail address. We do not change the content itself. Photo files and the text of your dive stories stay as you made them, so they can still contain details that identify you. [[TO CONFIRM: Anonymize for imported dive logs: keep them, or always delete them]]",
+          "Anonymize: the content stays in Scuba SEAsons. It is no longer linked to a profile, a name or an e-mail address. We do not change the content itself. Photo files and the text of your dive stories stay as you made them, so they can still contain details that identify you.",
         ],
       },
       { kind: "subheading", text: "Limits today" },
@@ -140,7 +140,6 @@ export const PAGE_SECTIONS: ContentSection[] = [
         kind: "list",
         items: [
           "Photos of a dive story: when you delete your dive stories, image files that you added to those stories can stay on our servers. We are correcting this. Until then, write to support@scubaseasons.com and ask us to remove them. [[TO CONFIRM: the date of the correction]]",
-          "[[TO CONFIRM: what the deletion does to comments, likes, follows, dive sites that you submitted, and dive site header photos]]",
         ],
       },
       { kind: "subheading", text: "What is kept" },
@@ -148,7 +147,9 @@ export const PAGE_SECTIONS: ContentSection[] = [
         kind: "list",
         items: [
           "The content of each row that you left on Anonymize.",
-          "[[TO CONFIRM: how long backup copies and server logs are kept]]",
+          "Your comments, your likes, your follows, and the dive sites that you submitted. They stay in Scuba SEAsons, without a link to your profile.",
+          "A photo file that another record still uses (for example, the main photo of a dive site or of a species), also when you choose Delete for your photos.",
+          "Server logs, for 24 hours. We do not keep backup copies of the database, so no copy of your data stays in a backup.",
         ],
       },
       { kind: "subheading", text: "When" },
