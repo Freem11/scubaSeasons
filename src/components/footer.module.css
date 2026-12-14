@@ -61,7 +61,8 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: 2rem;
+  flex-wrap: wrap;
+  gap: 0.5rem 2rem;
   font-size: 14px;
   color: rgba(255, 255, 255, 0.8);
   font-weight: 500;
@@ -102,5 +103,14 @@
 }
 
 .textLink:hover {
+  text-decoration: none;
+}
+
+.footerLink {
+  color: inherit;
+  text-decoration: underline;
+}
+
+.footerLink:hover {
   text-decoration: none;
 }

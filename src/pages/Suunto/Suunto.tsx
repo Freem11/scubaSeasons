@@ -14,7 +14,7 @@ const STEPS_DATA: StepData[] = [
   {
     title: "Open 'Contribute' in the App",
     subtitle: "Step 1",
-    desc: "Open 'Contribute' then 'Link with your brand' in the app and select Suunto to initiate connection.",
+    desc: "Open 'Contribute', then 'Connect Device', then 'Link with your Brand' in the app and select Suunto to initiate connection.",
     imgSrcs: [
       'https://pub-9114df4c0fd044d0806a9e8819aa3212.r2.dev/suunto1a.png',
       'https://pub-9114df4c0fd044d0806a9e8819aa3212.r2.dev/suunto1b.png'
@@ -55,7 +55,7 @@ const FAQ_DATA = [
   },
   {
     question: "How do I disconnect my account?",
-    answer: "You can revoke access at any time under Contribute > Link with your brand > Suunto Account within the app, or directly from your Suunto profile account management online."
+    answer: "You can revoke access at any time within the app: go to Profile > Settings > Connected Services and tap 'Disconnect' on the Suunto Cloud row. You can also revoke it directly from your Suunto profile account management online."
   }
 ];
 

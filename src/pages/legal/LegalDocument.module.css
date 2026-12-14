@@ -1,0 +1,86 @@
+.legalPage {
+  min-height: 100vh;
+
+  & * {
+    box-sizing: border-box;
+  }
+}
+
+.headerBackground {
+  background-color: #0173e6;
+  width: 100%;
+  height: 82px;
+  margin-bottom: 40px;
+}
+
+.legalHeader {
+  text-align: center;
+}
+
+.legalHeader h1 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #1a202c;
+}
+
+.legalContent {
+  max-width: 800px;
+  margin: 0 auto;
+  color: #4a5568;
+  line-height: 1.6;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+.legalContent h2 {
+  font-size: 1.4rem;
+  color: #1a202c;
+  margin-top: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.legalContent p {
+  opacity: 1;
+  margin-bottom: 1rem;
+}
+
+.legalContent ul {
+  margin-bottom: 1rem;
+  padding-left: 1.2rem;
+}
+
+.legalContent li {
+  margin-bottom: 0.6rem;
+  text-wrap: pretty;
+}
+
+.legalContent li > ul {
+  margin-top: 0.6rem;
+  margin-bottom: 0;
+}
+
+.legalContent strong {
+  color: #1a202c;
+}
+
+.legalLink {
+  color: #0073e6;
+  text-decoration: underline;
+}
+
+.legalLink:hover {
+  text-decoration: none;
+}
+
+.toConfirm {
+  background-color: #fff3cd;
+  color: #664d03;
+  padding: 0 0.25rem;
+  border-radius: 4px;
+}
+
+@media (max-width: 768px) {
+  .legalHeader h1 {
+    font-size: 2rem;
+  }
+}

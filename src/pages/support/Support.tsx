@@ -34,13 +34,13 @@ const SUPPORT_CATEGORIES = [
 const FAQ_DATA: FAQItem[] = [
   {
     category: "Device & Cloud Sync",
-    question: "How do I connect my Suunto account to auto-sync dives?",
-    answer: "Navigate to 'Contribute' > 'Link with your brand' in the app and select Suunto. Follow the OAuth prompt to log in and grant permissions. Dives synced to the Suunto app will automatically import.",
+    question: "How do I connect my Suunto account and import my dives?",
+    answer: "In the app, go to Contribute > Connect Device > Link with your Brand and select Suunto. Follow the Suunto prompt to log in and grant permissions. Then choose a date range and tap 'Import dives' to bring the dives from your Suunto account into your logbook.",
   },
   {
     category: "Device & Cloud Sync",
     question: "Why aren't my latest dives appearing in Scuba Seasons?",
-    answer: "Ensure your dive computer has first synced to its official manufacturer app (e.g., Suunto App). Cloud syncing can take 1–2 minutes. You can also manually pull updates via Contribute > Link with your brand > [Brand] > Refresh Sync.",
+    answer: "Ensure your dive computer has first synced to its official manufacturer app (e.g., Suunto App). Cloud syncing can take 1–2 minutes. Then go to Contribute > Connect Device > Link with your Brand > Suunto and tap 'Import dives'.",
   },
   {
     category: "Dive Logs & Media",
@@ -50,12 +50,12 @@ const FAQ_DATA: FAQItem[] = [
   {
     category: "Account & Data",
     question: "Can I export my dive logs to another format?",
-    answer: "Yes, you can export your complete dive history, depth logs, and site logs in standard formats (such as CSV or UDDF) under Account Settings > Export Data.",
+    answer: "Yes. In the app, go to Profile > Settings > Data & Backups > Export Your Data. Dive logs export as a UDDF file, the open standard that most dive-log apps read. Condition reports and photo records export as JSON files. Photo files save to a folder that you select on your phone, for a date range of 30 days at most.",
   },
   {
     category: "Account & Data",
     question: "How do I disconnect a brand integration?",
-    answer: "Go to Contribute > Link with your brand > select the connected brand, and tap 'Disconnect Account'. You can also revoke access from the provider's online portal.",
+    answer: "Go to Profile > Settings > Connected Services and tap 'Disconnect' on the row of the service (for example Suunto Cloud). You can also go to Contribute > Connect Device > Link with your Brand and tap 'Disconnect' on the card of the connected account. You can also revoke access from the provider's online portal.",
   },
   {
     category: "Troubleshooting",
