@@ -89,14 +89,14 @@ You retain full control over your connected third-party accounts and stored data
 - **In Scuba SEAsons:** Open Settings > Connected Services, select the connected service (such as Suunto Cloud, or Garmin Connect when available), and tap Disconnect.
 - **Directly via Your Wearable Provider:** You may also revoke Scuba SEAsons' access at any time inside your wearable provider's account settings (for example, under Account Information > Consent & Connected Apps in Garmin Connect, or Connected Apps / Partner Services in the Suunto app). Revoking access invalidates the synchronization tokens and stops all future telemetry imports.
 
-**Account Deletion Options:** When you delete your account, your profile (including the access tokens of linked services), your sign-in, and your notifications are always deleted, and any Staff permissions linked to a Partner account are removed. For your content, the "Account Deletion" page has three rows: My Dive Stories, My Imported Dive Logs, and My Sea Life Photos. For each row, choose:
+**Account Deletion Options:** When you delete your account, your profile (including the access tokens of linked services), your sign-in, and your notifications are always deleted, and any Staff permissions linked to a Partner account are removed. Your approved marine life sightings and their photos, and the dive sites that you submitted, are not deleted with your account. They are anonymized automatically: they stay in Scuba SEAsons, without a link to your profile, so that the entire diving community continues to benefit from accurate sighting records and dive site data. For your other content, the "Account Deletion" page has two rows: My Dive Stories and My Logs. For each row, choose:
 
 - **Anonymize (the default):** The content stays in Scuba SEAsons, so the diving and scientific communities continue to benefit from it, but it is no longer linked to a profile, a name, or an e-mail address. Photo files and the text of your Dive Stories stay as you made them, so they can still contain details that identify you.
-- **Delete:** The content of that row is permanently deleted.
+- **Delete:** The content of that row is permanently deleted. For My Dive Stories, this includes the photos of those stories. A story photo that became an approved marine life sighting, or that is the main photo of a dive site, is kept.
 
-Your comments, your likes, your follows, and the dive sites that you submitted also stay in Scuba SEAsons, without a link to your profile. If you choose Delete for your photos, a photo file that another record still uses (for example, the main photo of a dive site or of a species) is kept.
+Your comments, your likes, and your follows also stay in Scuba SEAsons, without a link to your profile. Photo files that are kept stay as you made them, so they can still contain details that identify you.
 
-**Garmin Connect Data:** Data that we received from Garmin Connect is always deleted with your account, whatever you choose for the three rows.
+**Garmin Connect Data:** Data that we received from Garmin Connect is always deleted with your account, whatever you choose for the two rows.
 
 **How to Request Account Deletion:**
 
@@ -105,7 +105,7 @@ Your comments, your likes, your follows, and the dive sites that you submitted a
 
 **Deletion Timeline:** In the app, the deletion happens immediately. For a request by e-mail or web form, we delete or anonymize your account and personal data in our active systems within 14 days. We do not keep backup copies of the database, so no copy stays in a backup. To keep your own copy, export your data before you delete your account (section 5).
 
-**How Long We Keep Data:** We keep your account data and content, including data from connected services, while you have an account or until you delete it as described above. Server logs are kept for 24 hours.
+**How Long We Keep Data:** We keep your account data and content, including data from connected services, while you have an account or until you delete it as described above. Content that is anonymized stays in Scuba SEAsons after your account is deleted. Server logs are kept for 24 hours.
 
 ## 7. Changes to This Policy & Contact Us
 
